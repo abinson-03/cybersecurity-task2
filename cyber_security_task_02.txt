@@ -1,0 +1,132 @@
+# Cyber Security Task 02: CIA Triad & Risk Assessment
+
+## Part A: Understanding the CIA Triad
+
+### Confidentiality
+* **Definition:** Ensuring that sensitive information is accessed only by authorized individuals, processes, or systems, and preventing unauthorized disclosure.
+* **Why it is important:** It protects privacy, safeguards intellectual property, and maintains trust between organizations and their clients. Without it, organizations are vulnerable to data breaches and identity theft.
+* **Real-world example:** A hospital keeping patient medical records private, or a bank encrypting customer account details so they cannot be read if intercepted.
+
+### Integrity
+* **Definition:** Ensuring that information remains accurate, consistent, and unaltered from its original state by unauthorized individuals.
+* **Why it is important:** It guarantees that data can be trusted for decision-making. Without integrity, financial records could be manipulated, or critical communications could be intercepted and changed.
+* **Real-world example:** A user transferring $100 online; integrity ensures the amount is not changed to $10,000 by a hacker during the transaction process.
+
+### Availability
+* **Definition:** Ensuring that information, systems, and resources are accessible and usable by authorized users whenever they are needed.
+* **Why it is important:** System downtime can cause significant financial loss, disrupt critical operations, and damage an organization's reputation. 
+* **Real-world example:** An e-commerce website remaining accessible during a major sale event (like Black Friday) without crashing, or a hospital's emergency response system being online 24/7.
+
+### CIA Triad Comparison Table
+
+| Concept | Primary Goal | Focus Area | Common Implementation |
+| :--- | :--- | :--- | :--- |
+| **Confidentiality** | Prevent unauthorized access | Privacy & Secrecy | Encryption, Passwords, Biometrics |
+| **Integrity** | Prevent unauthorized modification | Accuracy & Trustworthiness | Hashing, Digital Signatures, Checksums |
+| **Availability** | Ensure authorized access | Uptime & Accessibility | Backups, Redundancy, DDoS Protection |
+
+---
+
+## Part B: Real-World Case Study
+
+**Chosen Attack: WannaCry Ransomware (2017)**
+
+1. **What happened?** 
+   In May 2017, a worldwide ransomware attack spread rapidly through unpatched Windows systems using an exploit called EternalBlue. Once it infected a computer, it encrypted the user's files and demanded a ransom payment in Bitcoin to unlock them.
+2. **Which part of the CIA Triad was affected?** 
+   Primarily **Availability**. Users and organizations could no longer access their own critical files and systems because they were locked behind encryption.
+3. **What was the impact?** 
+   It affected hundreds of thousands of computers across 150 countries. The UK's National Health Service (NHS) was severely hit, leading to canceled appointments and hospital diversions. Total financial damages globally were estimated in the billions of dollars.
+4. **How could it have been prevented?** 
+   The attack could have been largely prevented by applying the security patches released by Microsoft months prior to the attack. Additionally, maintaining secure, offline backups of critical data would have mitigated the impact, and updated anti-malware solutions could have detected the threat.
+
+---
+
+## Part C: Risk Assessment Activity
+
+**Security Analyst for a College: 5 Assets Needing Protection**
+
+| Asset | Threat | Impact | Risk Level |
+| :--- | :--- | :--- | :--- |
+| **Student Records** | Data Breach (Unauthorized Access) | High | High |
+| **Examination Data** | Unauthorized Modification (Cheating/Leaking) | High | High |
+| **College Website** | DDoS Attack (Website taking offline) | Medium | Medium |
+| **Faculty Information** | Phishing Attack on Faculty | Medium | Medium |
+| **Network Infrastructure** | Malware / Ransomware | High | High |
+
+---
+
+## Part D: Threat Identification
+
+1. **Insider Threat**
+   * **Description:** A security risk originating from within the targeted organization, typically from an employee, former employee, or contractor who has authorized access to the network or data.
+   * **Possible Impact:** Data theft, sabotage, or accidental data leaks resulting in financial loss and reputation damage.
+   * **Prevention Methods:** Implement the principle of least privilege, strict access controls, employee monitoring, and thorough offboarding procedures when staff leave.
+
+2. **Malware**
+   * **Description:** Malicious software designed to infiltrate, damage, or disrupt computers, servers, or networks (includes viruses, worms, trojans, and ransomware).
+   * **Possible Impact:** Data loss, system downtime, unauthorized remote access, and financial extortion.
+   * **Prevention Methods:** Install updated antivirus/anti-malware software, use firewalls, segment networks, and conduct regular malware scans.
+
+3. **Phishing**
+   * **Description:** A social engineering attack where attackers deceive individuals into revealing sensitive information (like passwords) by masquerading as a trustworthy entity in emails or messages.
+   * **Possible Impact:** Compromised user accounts, identity theft, unauthorized access to corporate networks, and financial fraud.
+   * **Prevention Methods:** Implement email filtering, conduct mandatory employee security awareness training, and enforce Multi-Factor Authentication (MFA).
+
+4. **Weak Passwords**
+   * **Description:** Passwords that are easily guessable, short, or commonly used (e.g., "password123" or "admin"), making systems vulnerable to brute-force or dictionary attacks.
+   * **Possible Impact:** Unauthorized system access, account takeover, and subsequent data breaches.
+   * **Prevention Methods:** Enforce strong password policies (minimum length, complexity), encourage the use of password managers, and implement MFA.
+
+5. **Unpatched Systems**
+   * **Description:** Software, operating systems, or applications that have known vulnerabilities which have not been updated or "patched" by the vendor or IT administrator.
+   * **Possible Impact:** Exploitation by attackers to gain unauthorized access, deploy malware, or cause system crashes.
+   * **Prevention Methods:** Use automated patch management systems, conduct regular vulnerability scanning, and apply critical updates immediately.
+
+---
+
+## Part E: Security Recommendations
+
+Based on the risk assessment, here are 10 crucial security recommendations:
+
+1. **Enable Multi-Factor Authentication (MFA):** Important because even if a password is compromised, the attacker still needs a secondary token (like a phone app code) to access the account.
+2. **Regular System Updates and Patching:** Important because it closes known software vulnerabilities that attackers actively search for and exploit.
+3. **Strong Password Policies:** Important because complex and unique passwords resist automated brute-force and dictionary attacks.
+4. **Employee Security Training:** Important because human error is a leading cause of breaches; training helps staff recognize phishing and other social engineering attacks.
+5. **Regular Off-site Backups:** Important because having secure, disconnected backups ensures that data can be recovered during a ransomware attack or hardware failure without paying a ransom.
+6. **Implement the Principle of Least Privilege (PoLP):** Important because restricting users to only the access they strictly need minimizes the potential damage if their account is compromised.
+7. **Deploy Firewalls and Antivirus Software:** Important as the fundamental first line of defense to block malicious network traffic and detect known malicious files.
+8. **Network Segmentation:** Important because it prevents an attacker or malware from moving laterally across the entire network if one segment (like a student lab) is breached.
+9. **Regular Security Audits and Vulnerability Scanning:** Important because it proactively identifies weaknesses in the security posture before malicious actors can find and exploit them.
+10. **Develop an Incident Response Plan:** Important because having a clear, tested protocol reduces downtime and confusion during an actual cyber attack, allowing for a swift recovery.
+
+---
+
+## Part F: Mini Security Consultant Activity
+
+**Cybersecurity Posture Improvement Report**
+
+**To:** College Administration
+**From:** Security Consultant
+**Subject:** Strategic Recommendations for Improving Cybersecurity Posture
+
+### Top 5 Risks
+1. **Phishing Attacks Targeting Faculty/Staff:** High risk of credential theft leading to unauthorized network access.
+2. **Unpatched Systems and Software:** Outdated systems leave known vulnerabilities open to exploitation by malware and ransomware.
+3. **Weak Access Controls:** Lack of strong authentication increases susceptibility to brute-force attacks and account takeovers.
+4. **Data Breach of Student Records:** Potential exposure of highly sensitive personally identifiable information (PII) and academic records.
+5. **DDoS Attacks on College Infrastructure:** Risk of disrupting critical online services, learning portals, and student enrollment platforms.
+
+### Top 5 Recommendations
+1. **Implement Multi-Factor Authentication (MFA):** Require MFA for all faculty, staff, and student accounts to severely mitigate the risk of compromised passwords.
+2. **Automate Patch Management:** Deploy automated systems to ensure all operating systems and software applications are updated promptly to eliminate known vulnerabilities.
+3. **Mandatory Security Awareness Training:** Conduct regular training sessions for all users to help them recognize, avoid, and report phishing attempts and social engineering tactics.
+4. **Enforce Strong Password Policies:** Mandate complex passwords and encourage the use of secure, approved password managers across the institution.
+5. **Implement Network Segmentation:** Separate critical infrastructure (like databases holding student records) from general-use networks (like student/guest Wi-Fi) to limit lateral movement during a potential breach.
+
+### Expected Benefits
+* **Significantly Reduced Attack Surface:** Implementing MFA and consistent patching will close the most common avenues for cyber attacks.
+* **Protection of Reputation and Trust:** Securing sensitive data maintains the vital trust of students, parents, and regulatory bodies.
+* **Minimal Operational Disruption:** Proactive defensive measures prevent costly, extended downtime caused by ransomware or infrastructure attacks.
+* **Empowered User Base:** Consistent security training transforms users from potential liabilities into an active, aware first line of defense.
+* **Regulatory Compliance:** Improved security controls ensure better alignment with educational data privacy regulations (such as FERPA) regarding student information.
